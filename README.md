@@ -1,29 +1,19 @@
 # NV FASTFOOD — Real Business Website Project
 
-A responsive student-built website concept for NV FASTFOOD, Kudasan, Gandhinagar.
+A responsive student website concept for NV FASTFOOD, Kudasan, Gandhinagar.
 
-## Pages
-- Home
-- Menu
-- About
-- Gallery
-- Contact
-
-## Features
-- Responsive/mobile-first layout
-- Mobile navigation
-- Interactive menu search and category filters
-- Call and external ordering CTAs
-- Google Maps embed
-- Accessible labels and skip link
-- Real business photos supplied for the project
-- No fabricated business logo
+## Pages and features
+- Home, Menu, About, Gallery, Contact
+- Responsive layout and mobile navigation
+- Menu search and category filters
+- Call and external ordering links, Google Maps embed
+- Text-only business name, six illustrative food images
 
 ## Technology
-HTML5, CSS3, Vanilla JavaScript.
+HTML5, CSS3 and vanilla JavaScript.
 
-## Business basis
-Business information was researched from publicly available listings and the business's permission was obtained for the student project. Menu items shown are representative of publicly listed menu information; current availability/pricing should be confirmed through the restaurant's active ordering channel.
+## Business information and images
+The original project used public business information and recorded that permission was obtained. The student should retain confirmation from the owner and verify the details. Menu items are representative and current pricing and availability should be confirmed through the restaurant. The supplied food illustrations are not verified photos of actual dishes or premises. No restaurant interior image is included.
 
-## External ordering
-The website links customers to the business's public Zomato ordering page rather than pretending to provide a custom payment/order-management system.
+## Running locally
+Open index.html in a web browser. Internet access is needed for external fonts, maps and ordering links.

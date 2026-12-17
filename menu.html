@@ -1,21 +1,57 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="NV FASTFOOD menu — vegetarian fast food, North Indian, Chinese and beverages."><title>Menu | NV FASTFOOD</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head>
-<body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="container nav-wrap"><a class="brand" href="index.html"><span class="brand-mark">NV</span><span>FASTFOOD</span></a><button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button><nav class="nav"><a href="index.html">Home</a><a class="active" href="menu.html">Menu</a><a href="about.html">About</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a><a class="nav-cta" href="https://www.zomato.com/ahmedabad/nv-fastfood-airport-gandhinagar-highway-gandhinagar/order" target="_blank" rel="noopener">Order Online</a></nav></div></header>
-<main id="main"><section class="page-hero"><div class="container"><p class="eyebrow">THE MENU</p><h1>Pick your craving.</h1><p>Explore vegetarian favourites across meals, snacks, Chinese dishes and beverages.</p></div></section>
-<section class="menu-section"><div class="container"><div class="menu-tools"><label class="search"><span>⌕</span><input id="menuSearch" type="search" placeholder="Search dishes..." aria-label="Search dishes"></label><div class="filters" role="group" aria-label="Filter menu"><button class="filter active" data-filter="all">All</button><button class="filter" data-filter="thali">Thali</button><button class="filter" data-filter="indian">North Indian</button><button class="filter" data-filter="chinese">Chinese</button><button class="filter" data-filter="snacks">Snacks</button><button class="filter" data-filter="drinks">Beverages</button></div></div>
-<div id="menuGrid" class="menu-grid">
-<article class="menu-item" data-category="thali indian" data-name="student thali"><div class="menu-number">01</div><div><h3>Student Thali</h3><p>A budget-friendly complete meal.</p></div><span class="price">Thali</span></article>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NV FASTFOOD — vegetarian meals and snacks in Kudasan, Gandhinagar.">
+  <title>Menu | NV FASTFOOD</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html">NV FASTFOOD</a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+<a class="active" aria-current="page" href="menu.html">Menu</a>
+<a href="about.html">About</a>
+<a href="gallery.html">Gallery</a>
+<a href="contact.html">Contact</a>
+      <a class="nav-cta" href="https://www.zomato.com/ahmedabad/nv-fastfood-airport-gandhinagar-highway-gandhinagar/order" target="_blank" rel="noopener">Order Online</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="page-hero"><div class="container"><p class="eyebrow">THE MENU</p><h1>Pick your craving.</h1><p>Explore vegetarian favourites across meals, snacks, Chinese dishes and beverages.</p></div></section>
+<section class="menu-section"><div class="container"><div class="menu-tools"><label class="search"><span>⌕</span><input id="menuSearch" type="search" placeholder="Search dishes..." aria-label="Search dishes"></label><div class="filters" role="group" aria-label="Filter menu"><button class="filter active" data-filter="all">All</button><button class="filter" data-filter="thali">Thali</button><button class="filter" data-filter="indian">North Indian</button><button class="filter" data-filter="chinese">Chinese</button><button class="filter" data-filter="snacks">Snacks</button><button class="filter" data-filter="drinks">Beverages</button></div></div><div id="menuGrid" class="menu-grid">
+<article class="menu-item has-photo" data-category="thali indian" data-name="student thali"><img class="menu-photo" src="images/thali.jpg" alt="Illustrative vegetarian thali" loading="lazy"><div><h3>Student Thali</h3><p>A budget-friendly complete meal.</p></div><span class="price">Thali</span></article>
 <article class="menu-item" data-category="thali indian" data-name="premium thali"><div class="menu-number">02</div><div><h3>Premium Thali</h3><p>A fuller meal for a satisfying lunch or dinner.</p></div><span class="price">Thali</span></article>
 <article class="menu-item" data-category="thali indian" data-name="budget thali"><div class="menu-number">03</div><div><h3>Budget Thali</h3><p>Everyday comfort food at an approachable price.</p></div><span class="price">Thali</span></article>
 <article class="menu-item" data-category="indian" data-name="paneer butter masala"><div class="menu-number">04</div><div><h3>Paneer Butter Masala</h3><p>Creamy paneer curry for a classic North Indian meal.</p></div><span class="price">Main Course</span></article>
 <article class="menu-item" data-category="indian" data-name="paneer tikka masala"><div class="menu-number">05</div><div><h3>Paneer Tikka Masala</h3><p>Paneer in a rich, spiced gravy.</p></div><span class="price">Main Course</span></article>
-<article class="menu-item" data-category="chinese" data-name="veg hakka noodles"><div class="menu-number">06</div><div><h3>Veg Hakka Noodles</h3><p>Vegetable noodles with classic Indo-Chinese flavours.</p></div><span class="price">Chinese</span></article>
-<article class="menu-item" data-category="chinese" data-name="veg fried rice"><div class="menu-number">07</div><div><h3>Veg Fried Rice</h3><p>A quick, flavourful rice favourite.</p></div><span class="price">Chinese</span></article>
-<article class="menu-item" data-category="snacks" data-name="veg cheese grilled sandwich"><div class="menu-number">08</div><div><h3>Veg Cheese Grilled Sandwich</h3><p>Toasted, cheesy and made for a quick bite.</p></div><span class="price">Snack</span></article>
-<article class="menu-item" data-category="snacks" data-name="french fries"><div class="menu-number">09</div><div><h3>French Fries</h3><p>Crispy, salty and easy to share.</p></div><span class="price">Snack</span></article>
-<article class="menu-item" data-category="snacks" data-name="manchurian dry"><div class="menu-number">10</div><div><h3>Manchurian Dry</h3><p>A popular Indo-Chinese starter.</p></div><span class="price">Starter</span></article>
+<article class="menu-item has-photo" data-category="chinese" data-name="veg hakka noodles"><img class="menu-photo" src="images/noodles.jpg" alt="Illustrative Veg Hakka Noodles" loading="lazy"><div><h3>Veg Hakka Noodles</h3><p>Vegetable noodles with classic Indo-Chinese flavours.</p></div><span class="price">Chinese</span></article>
+<article class="menu-item has-photo" data-category="chinese" data-name="veg fried rice"><img class="menu-photo" src="images/fried-rice.jpg" alt="Illustrative Veg Fried Rice" loading="lazy"><div><h3>Veg Fried Rice</h3><p>A quick, flavourful rice favourite.</p></div><span class="price">Chinese</span></article>
+<article class="menu-item has-photo" data-category="snacks" data-name="veg cheese grilled sandwich"><img class="menu-photo" src="images/sandwich.jpg" alt="Illustrative Veg Cheese Grilled Sandwich" loading="lazy"><div><h3>Veg Cheese Grilled Sandwich</h3><p>Toasted, cheesy and made for a quick bite.</p></div><span class="price">Snack</span></article>
+<article class="menu-item has-photo" data-category="snacks" data-name="french fries"><img class="menu-photo" src="images/fries.jpg" alt="Illustrative French Fries" loading="lazy"><div><h3>French Fries</h3><p>Crispy, salty and easy to share.</p></div><span class="price">Snack</span></article>
+<article class="menu-item has-photo" data-category="snacks chinese" data-name="manchurian dry"><img class="menu-photo" src="images/starter.jpg" alt="Illustrative Manchurian Dry" loading="lazy"><div><h3>Manchurian Dry</h3><p>A popular Indo-Chinese starter.</p></div><span class="price">Starter</span></article>
 <article class="menu-item" data-category="drinks" data-name="cold coffee"><div class="menu-number">11</div><div><h3>Cold Coffee</h3><p>Chilled and creamy beverage.</p></div><span class="price">Beverage</span></article>
-<article class="menu-item" data-category="drinks" data-name="chaas tea coffee"><div class="menu-number">12</div><div><h3>Chaas, Tea & Coffee</h3><p>Simple refreshers to pair with your meal.</p></div><span class="price">Beverage</span></article>
-</div><p id="emptyState" class="empty-state" hidden>No dishes match your search. Try another category or dish name.</p>
-<div class="menu-note"><strong>Menu note</strong><span>Items and categories are presented from the business's public menu information. For the latest availability and pricing, use the restaurant's current ordering channel.</span></div></div></section></main>
-<footer class="footer"><div class="container footer-grid"><div><a class="brand footer-brand" href="index.html"><span class="brand-mark">NV</span><span>FASTFOOD</span></a><p>Pure veg food, great taste and plenty of choice in Kudasan.</p></div><div><h4>Explore</h4><a href="index.html">Home</a><a href="about.html">About</a><a href="gallery.html">Gallery</a></div><div><h4>Visit</h4><p>Shop B/47, Ground Floor,<br>Pramukh Arcade-1, Kudasan,<br>Gandhinagar, Gujarat 382421</p></div><div><h4>Contact</h4><a href="tel:+919694569464">+91 96945 69464</a><a href="contact.html">Get directions</a></div></div><div class="container footer-bottom"><span>© 2026 NV FASTFOOD</span><span>Student website project</span></div></footer><script src="script.js"></script></body></html>
+<article class="menu-item" data-category="drinks" data-name="chaas tea  coffee"><div class="menu-number">12</div><div><h3>Chaas, Tea &amp; Coffee</h3><p>Simple refreshers to pair with your meal.</p></div><span class="price">Beverage</span></article>
+</div><p id="emptyState" class="empty-state" hidden>No dishes match your search. Try another category or dish name.</p><div class="menu-note"><strong>Menu note</strong><span>Items are representative of public menu information. Images are illustrative, including the general thali image; actual portions and ingredients may differ. For current availability and pricing, use the restaurant's ordering channel.</span></div></div></section>
+</main>
+<footer class="footer">
+  <div class="container footer-grid">
+    <div><a class="brand footer-brand" href="index.html">NV FASTFOOD</a><p>Pure veg food, great taste and plenty of choice in Kudasan.</p></div>
+    <div><h4>Explore</h4><a href="index.html">Home</a><a href="about.html">About</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></div>
+    <div><h4>Visit</h4><p>Shop B/47, Ground Floor,<br>Pramukh Arcade-1, Kudasan,<br>Gandhinagar, Gujarat 382421</p></div>
+    <div><h4>Contact</h4><a href="tel:+919694569464">+91 96945 69464</a><a href="contact.html">Get directions</a></div>
+  </div>
+  <div class="container footer-bottom"><span>© 2026 NV FASTFOOD</span><span>Student website project</span></div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
